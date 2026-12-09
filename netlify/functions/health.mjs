@@ -9,7 +9,7 @@ export default async function handler(req, context) {
     status: 'ok',
     timestamp: new Date().toISOString(),
     uptime: process.uptime(),
-    version: 'v53'
+    version: 'v55'
   }), {
     status: 200,
     headers: { 'Content-Type': 'application/json', ...CORS_HEADERS }
